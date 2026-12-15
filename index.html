@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pensiunea Pârâul Cerbului, cazare la munte în Apuseni">
+    <meta name="keywords" content="pensiune, cazare, munte">
+    <meta name="author" content="Pensiunea Pârâul Cerbului">
+    <title>Pensiunea Pârâul Cerbului</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+<style>
+    /* navbar */
+.main-navbar {
+    background-color: rgb(1, 66, 1);
+}
+
+.main-navbar .navbar-brand {
+    margin-bottom: 0;
+}
+
+.main-navbar .navbar-brand .nav-link {
+    color: white;
+    padding: 0;
+}
+
+.main-navbar .navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.main-navbar .main-menu .nav-link {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.main-navbar .main-menu .nav-link:hover {
+    color: white;
+}
+
+/* ca meniul fix sa nu acopere titlurile */
+h2 {
+    scroll-margin-top: 80px;
+}
+
+/* slider */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    /* RGB + Alpha (0-1) - pentru transparenta */
+}
+
+/* cards */
+.card img {
+    object-fit: cover;
+}
+
+.card .card-title {
+    font-size: 1.25rem;
+}
+
+/* footer */
+.main-footer {
+    background-color: rgb(1, 66, 1);
+    color: white;
+}
+
+.main-footer .logo {
+    color: white;
+    text-decoration: none;
+}
+
+.main-footer .logo img {
+    height: 30px;
+    margin-right: 6px;
+    vertical-align: bottom;
+}
+
+.main-footer ul a {
+    color: white;
+    font-size: 30px;
+}
+
+.main-footer ul a:hover {
+    color: #ffc107;
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 300px;
+    }
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark main-navbar sticky-top">
+        <nav class="container-xxl">
+            <h1 class="navbar-brand">
+                <a class="nav-link" href="index.html">
+                    <img src="./img/logo.png" alt="Logo pensiune" />Pârâul Cerbului
+                </a>
+            </h1>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="nav main-menu flex-column flex-lg-row ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#camere">Camere</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#activitati">Activități</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#acces">Cum ajungi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <div id="caruselPensiune" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#caruselPensiune" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#caruselPensiune" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#caruselPensiune" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#caruselPensiune" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#caruselPensiune" data-bs-slide-to="4"
+                aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./img/slide1.jpg" class="d-block w-100" alt="Pensiunea">
+                <div class="carousel-caption">
+                    <h5>Pensiunea Pârâul Cerbului</h5>
+                    <p>Liniște și aer curat la munte</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide2.jpg" class="d-block w-100" alt="Lac de munte">
+                <div class="carousel-caption">
+                    <h5>Lacul din vale</h5>
+                    <p>La 15 minute de mers pe jos</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide3.jpg" class="d-block w-100" alt="piscina">
+                <div class="carousel-caption">
+                    <h5>Piscina</h5>
+                    <p>Ideală pentru zilele toride de vară</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide4.jpg" class="d-block w-100" alt="barr">
+                <div class="carousel-caption">
+                    <h5>Baru'</h5>
+                    <p>Locul unde seara abia începe</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide5.jpg" class="d-block w-100" alt="breakfast">
+                <div class="carousel-caption">
+                    <h5>Micul dejun</h5>
+                    <p>Dimineți lente și farfurii pline pentru un weekend perfect</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#caruselPensiune" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#caruselPensiune" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container mt-5">
+        <p>
+            Bine ați venit la Pensiunea Pârâul Cerbului! Suntem o pensiune de familie, la munte, într-un sat liniștit
+            din Apuseni. Aveți la dispoziție camere curate, mic dejun cu produse de casă și trasee de drumeție care
+            pornesc chiar din curte. Vă așteptăm tot timpul anului, vara pentru plimbări și iarna pentru
+            liniște și zăpadă.
+        </p>
+
+        <hr />
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 id="despre">Despre noi</h2>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-12 col-md-6">
+                <p>
+                    Pensiunea Pârâul Cerbului este o casă de lemn din Munții Apuseni. A fost construită în 1974 și a
+                    fost renovată de curând.
+                </p>
+
+                <h3 class="mt-4">Mâncare</h3>
+                <p>
+                    La mic dejun servim brânză, pâine de casă, miere și gem. Seara putem pregăti cină la cerere.
+                </p>
+
+                <h3 class="mt-4">Locație</h3>
+                <p>
+                    Suntem la o oră și jumătate de Cluj-Napoca, într-un sat liniștit.
+                </p>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <img class="w-100 rounded mt-4 mt-md-0" src="./img/despre.jpg" alt="Pensiunea la apus" />
+            </div>
+        </div>
+
+        <hr class="mt-5" />
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 id="camere">Camere</h2>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-12">
+                <p>
+                    Toate camerele au baie proprie. Prețul include micul dejun.
+                </p>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card mb-4">
+                    <img src="./img/camera-dubla.jpg" class="card-img-top" alt="Camera dublă">
+                    <div class="card-body">
+                        <h3 class="card-title">Camera dublă</h3>
+                        <p class="card-text">2 persoane</p>
+                        <p class="card-text">220 lei / noapte</p>
+                        <span class="badge bg-success">Disponibilă</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card mb-4">
+                    <img src="./img/camera-familiala.jpg" class="card-img-top" alt="Camera familială">
+                    <div class="card-body">
+                        <h3 class="card-title">Camera familială</h3>
+                        <p class="card-text">4 persoane</p>
+                        <p class="card-text">340 lei / noapte</p>
+                        <span class="badge bg-warning text-dark">Ofertă weekend</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card mb-4">
+                    <img src="./img/apartament.jpg" class="card-img-top" alt="Apartament">
+                    <div class="card-body">
+                        <h3 class="card-title">Apartament</h3>
+                        <p class="card-text">3 persoane</p>
+                        <p class="card-text">480 lei / noapte</p>
+                        <span class="badge bg-danger">Ultima cameră</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card mb-4">
+                    <img src="./img/casuta-lemn.jpg" class="card-img-top" alt="Căsuță de lemn">
+                    <div class="card-body">
+                        <h3 class="card-title">Căsuța de lemn</h3>
+                        <p class="card-text">2 persoane</p>
+                        <p class="card-text">390 lei / noapte</p>
+                        <span class="badge bg-primary">Nou</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="mt-4" />
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 id="activitati">Activități</h2>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-12 col-md-4">
+                <h3>Drumeții</h3>
+                <p>Există trei trasee marcate care pornesc din curtea pensiunii.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>Biciclete</h3>
+                <p>Putem închiria biciclete pentru plimbări prin pădure.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>Foc de tabără</h3>
+                <p>Seara facem foc în curte și coacem cartofi.</p>
+            </div>
+        </div>
+
+        <hr class="mt-4" />
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 id="acces">Cum ajungi</h2>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-12 col-md-6">
+                <h3>Cu mașina</h3>
+                <p>
+                    Din Cluj-Napoca mergi pe DN1 spre Huedin, apoi spre Valea Brazilor. După 12 km vezi indicatorul
+                    pensiunii.
+                </p>
+            </div>
+            <div class="col-12 col-md-6">
+                <h3>Program</h3>
+                <p>
+                    Check-in de la 14:00, check-out până la 11:00. Micul dejun se servește între 08:00 și 10:30.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="main-footer mt-5">
+        <div class="container">
+            <div class="row pt-4">
+                <div class="col-12 col-md-4 mb-3">
+                    <h4>Contact</h4>
+                    <p>
+                        Valea Brazilor nr. 27, Cluj<br>
+                        Telefon: 0710010101<br>
+                        Email: rezervari@paraulcerbului.ro
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <h4>Social media</h4>
+                    <ul class="nav list-unstyled d-flex">
+                        <li class="me-3">
+                            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                        </li>
+                        <li class="me-3">
+                            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <a href="index.html" class="logo">
+                        <img src="./img/logo.png" alt="Logo pensiune" />Pârâul Cerbului
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div class="pb-3">&copy; 2026 Pensiunea Pârâul Cerbului</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
